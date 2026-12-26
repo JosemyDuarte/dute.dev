@@ -36,5 +36,5 @@ export const EXTERNAL_LINKS = {
 	linkedin: 'https://www.linkedin.com/in/josemyduarte/',
 	blog: 'https://blog.dute.dev/',
 	email: 'mailto:me@dute.dev',
-	resume: 'https://drive.google.com/file/d/1fqSuTNF9Ii-ImAOyJ-lrj3jQnpFMEH1S/view'
+	resume: 'https://drive.google.com/file/d/1gfTv6NnjTqOxuMJW2ZqRYMclxfmg5aVC/view'
 } as const;
