@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { browser } from '$app/environment';
+	import { browser } from '$app/env';
 	import { onMount } from 'svelte';
-	import { colors, animation } from '$lib/brand';
+	import { colors, animation } from '#lib/brand.ts';
 
 	const colorSwatches = [
 		{

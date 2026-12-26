@@ -1,5 +1,5 @@
 <script>
-	import { EXTERNAL_LINKS } from '$lib/constants';
+	import { EXTERNAL_LINKS } from '#lib/constants.ts';
 </script>
 
 <div class="mt-10 flex items-center gap-5">

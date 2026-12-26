@@ -1,5 +1,5 @@
 <script>
-	import { EXTERNAL_LINKS } from '$lib/constants';
+	import { EXTERNAL_LINKS } from '#lib/constants.ts';
 </script>
 
 <header class="sticky top-0 z-20 border-b border-slate-100 bg-white/95 backdrop-blur">

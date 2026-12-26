@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { calculateEmojiPosition } from '$lib/utils/projectCard';
+import { calculateEmojiPosition } from '#lib/utils/projectCard.ts';
 
 describe('ProjectCard emoji positioning logic', () => {
 	it('should place emoji on left for even indices', () => {

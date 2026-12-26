@@ -1,4 +1,4 @@
-import { ANIMATION } from '$lib/constants';
+import { ANIMATION } from '#lib/constants.ts';
 
 /**
  * Calculate animation delay for staggered animations
