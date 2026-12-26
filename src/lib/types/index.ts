@@ -2,6 +2,8 @@
  * Shared TypeScript type definitions
  */
 
+import type { Snippet } from 'svelte';
+
 /**
  * Re-export Project type for easier imports
  */
@@ -30,7 +32,7 @@ export interface IdentifiableProps {
  */
 export interface ChildrenProps {
 	/** Child components or content */
-	children?: any;
+	children?: Snippet;
 }
 
 /**

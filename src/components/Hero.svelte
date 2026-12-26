@@ -35,8 +35,8 @@
 		<p
 			class="mx-auto -mt-4 w-full max-w-[1000px] text-center text-base text-slate-600 sm:text-lg md:text-xl"
 		>
-			Currently working at <span class="font-semibold">Microsoft</span>, in its Game Studios advertising
-			organization.
+			Currently working at <span class="font-semibold">Microsoft</span>, in its Game Studios
+			advertising organization.
 		</p>
 		<ContactActions />
 		<CtAs />
@@ -44,7 +44,7 @@
 		<a
 			href="#projects"
 			aria-label="Scroll down to view personal projects"
-			class="mt-6 flex motion-safe:animate-bounce flex-col items-center text-gray-400 transition duration-200 hover:text-blue-400"
+			class="mt-6 flex flex-col items-center text-gray-400 transition duration-200 hover:text-blue-400 motion-safe:animate-bounce"
 		>
 			<svg
 				xmlns="http://www.w3.org/2000/svg"

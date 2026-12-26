@@ -33,7 +33,7 @@ describe('openModal store', () => {
 
 	it('should notify subscribers on update', () => {
 		let notifiedValue;
-		const unsubscribe = openModal.subscribe(value => {
+		const unsubscribe = openModal.subscribe((value) => {
 			notifiedValue = value;
 		});
 

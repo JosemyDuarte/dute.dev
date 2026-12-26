@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { browser } from '$app/environment';
 	import { onMount } from 'svelte';
-	import { colors, typography, spacing, animation } from '$lib/brand';
+	import { colors, animation } from '$lib/brand';
 
 	const colorSwatches = [
 		{
@@ -138,16 +138,6 @@
 		setTimeout(() => triggerMotion('slide'), 300);
 		setTimeout(() => triggerMotion('scale'), 500);
 	});
-
-	function contrastColor(hex: string): string {
-		if (hex.startsWith('rgba') || hex.startsWith('rgb')) return '#ffffff';
-		const raw = hex.replace('#', '');
-		const r = parseInt(raw.substring(0, 2), 16);
-		const g = parseInt(raw.substring(2, 4), 16);
-		const b = parseInt(raw.substring(4, 6), 16);
-		const luminance = (0.299 * r + 0.587 * g + 0.114 * b) / 255;
-		return luminance > 0.5 ? '#1e293b' : '#ffffff';
-	}
 </script>
 
 <svelte:head>
@@ -196,7 +186,7 @@
 
 			<div class="grid grid-cols-1 gap-4 md:grid-cols-2">
 				<!-- Dark context -->
-				<div class="rounded-2xl border border-white/8 bg-white/[0.03] p-8">
+				<div class="border-white/8 rounded-2xl border bg-white/[0.03] p-8">
 					<p class="mb-6 text-xs text-slate-500">On dark background</p>
 					<div class="mb-4 flex flex-col gap-4">
 						<span class="poppins text-4xl font-bold"
@@ -232,8 +222,8 @@
 
 			<div class="mt-4 rounded-xl border border-red-900/30 bg-red-950/20 p-4">
 				<p class="text-xs text-red-400">
-					<strong>Don't:</strong> Remove the green from ".dev", change the font, or use the wordmark
-					in all-caps.
+					<strong>Don't:</strong> Remove the green from ".dev", change the font, or use the wordmark in
+					all-caps.
 				</p>
 			</div>
 		</section>
@@ -248,12 +238,9 @@
 
 			<div class="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4">
 				{#each colorSwatches as swatch}
-					<div class="overflow-hidden rounded-xl border border-white/8">
+					<div class="border-white/8 overflow-hidden rounded-xl border">
 						<!-- Swatch rectangle -->
-						<div
-							class="h-20 w-full"
-							style="background-color: {swatch.hex};"
-						></div>
+						<div class="h-20 w-full" style="background-color: {swatch.hex};"></div>
 						<!-- Swatch info -->
 						<div class="bg-white/[0.03] p-3">
 							<p class="mb-0.5 text-xs font-semibold text-white">{swatch.label}</p>
@@ -276,7 +263,7 @@
 
 			<div class="mb-10 grid grid-cols-1 gap-6 md:grid-cols-2">
 				<!-- Poppins -->
-				<div class="rounded-2xl border border-white/8 bg-white/[0.03] p-6">
+				<div class="border-white/8 rounded-2xl border bg-white/[0.03] p-6">
 					<p class="mb-4 font-mono text-[10px] uppercase tracking-widest text-slate-500">
 						Poppins · Headings
 					</p>
@@ -290,46 +277,46 @@
 							</div>
 						{/each}
 					</div>
-					<p class="mt-6 poppins text-4xl font-black leading-tight text-white">
+					<p class="poppins mt-6 text-4xl font-black leading-tight text-white">
 						dute.dev<br />builds things<br />that scale.
 					</p>
 				</div>
 
 				<!-- Open Sans -->
-				<div class="rounded-2xl border border-white/8 bg-white/[0.03] p-6">
+				<div class="border-white/8 rounded-2xl border bg-white/[0.03] p-6">
 					<p class="mb-4 font-mono text-[10px] uppercase tracking-widest text-slate-500">
 						Open Sans · Body
 					</p>
 					<div class="flex flex-col gap-3">
 						<div class="flex items-baseline justify-between">
-							<span class="text-xl text-white font-normal">Aa Bb Cc</span>
+							<span class="text-xl font-normal text-white">Aa Bb Cc</span>
 							<span class="text-xs text-slate-600">Regular / 400</span>
 						</div>
 						<div class="flex items-baseline justify-between">
-							<span class="text-xl text-white font-semibold">Aa Bb Cc</span>
+							<span class="text-xl font-semibold text-white">Aa Bb Cc</span>
 							<span class="text-xs text-slate-600">Semibold / 600</span>
 						</div>
 						<div class="flex items-baseline justify-between">
-							<span class="text-xl text-white font-bold">Aa Bb Cc</span>
+							<span class="text-xl font-bold text-white">Aa Bb Cc</span>
 							<span class="text-xs text-slate-600">Bold / 700</span>
 						</div>
 						<div class="flex items-baseline justify-between">
-							<span class="text-xl text-white italic font-normal">Aa Bb Cc</span>
+							<span class="text-xl font-normal italic text-white">Aa Bb Cc</span>
 							<span class="text-xs text-slate-600">Italic / 400</span>
 						</div>
 					</div>
 					<p class="mt-6 text-sm leading-relaxed text-slate-300">
-						I assist companies in creating scalable and reliable cloud applications, ensuring service
-						stability through technical excellence.
+						I assist companies in creating scalable and reliable cloud applications, ensuring
+						service stability through technical excellence.
 					</p>
 				</div>
 			</div>
 
 			<!-- Type scale table -->
-			<div class="overflow-hidden rounded-2xl border border-white/8">
+			<div class="border-white/8 overflow-hidden rounded-2xl border">
 				<table class="w-full text-sm">
 					<thead>
-						<tr class="border-b border-white/8 bg-white/[0.03]">
+						<tr class="border-white/8 border-b bg-white/[0.03]">
 							<th class="px-4 py-3 text-left text-xs font-semibold text-slate-500">Scale</th>
 							<th class="px-4 py-3 text-left text-xs font-semibold text-slate-500">Size</th>
 							<th class="px-4 py-3 text-left text-xs font-semibold text-slate-500">Usage</th>
@@ -359,7 +346,7 @@
 			</div>
 
 			<!-- Buttons on dark -->
-			<div class="mb-6 rounded-2xl border border-white/8 bg-white/[0.03] p-6">
+			<div class="border-white/8 mb-6 rounded-2xl border bg-white/[0.03] p-6">
 				<p class="mb-6 font-mono text-[10px] uppercase tracking-widest text-slate-500">
 					Buttons · Dark context
 				</p>
@@ -367,10 +354,11 @@
 					<button class="text-white">Default</button>
 					<button class="specialBtn text-white">Special</button>
 					<button class="specialBtnDark">Primary CTA</button>
-					<button disabled class="cursor-not-allowed opacity-40 text-white">Disabled</button>
+					<button disabled class="cursor-not-allowed text-white opacity-40">Disabled</button>
 				</div>
 				<p class="mt-4 text-xs text-slate-600">
-					Default: white bg, primary border on hover · specialBtn: 2px primary border · specialBtnDark: filled primary bg
+					Default: white bg, primary border on hover · specialBtn: 2px primary border ·
+					specialBtnDark: filled primary bg
 				</p>
 			</div>
 
@@ -387,7 +375,7 @@
 			</div>
 
 			<!-- Badges -->
-			<div class="rounded-2xl border border-white/8 bg-white/[0.03] p-6">
+			<div class="border-white/8 rounded-2xl border bg-white/[0.03] p-6">
 				<p class="mb-6 font-mono text-[10px] uppercase tracking-widest text-slate-500">
 					Badges & Pills
 				</p>
@@ -402,15 +390,18 @@
 					>
 						Cloudflare Workers
 					</span>
-					<span class="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-slate-300"
+					<span
+						class="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-slate-300"
 					>
 						TypeScript
 					</span>
-					<span class="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-slate-300"
+					<span
+						class="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-slate-300"
 					>
 						Go
 					</span>
-					<span class="rounded-full border border-green-500/20 bg-green-500/10 px-3 py-1 text-xs text-green-400"
+					<span
+						class="rounded-full border border-green-500/20 bg-green-500/10 px-3 py-1 text-xs text-green-400"
 					>
 						Active
 					</span>
@@ -431,14 +422,17 @@
 
 			<p class="mb-8 max-w-2xl text-sm leading-relaxed text-slate-400">
 				The dute.dev voice is <strong class="text-white">professional but never stuffy</strong>.
-				Confident without bragging. Direct and concrete — short taglines grounded by a single explanatory
-				sentence. Self-deprecating humor shows up occasionally, always punching at the work, never the person.
+				Confident without bragging. Direct and concrete — short taglines grounded by a single
+				explanatory sentence. Self-deprecating humor shows up occasionally, always punching at the
+				work, never the person.
 			</p>
 
 			<!-- We say / don't say -->
 			<div class="mb-8 grid grid-cols-1 gap-4 md:grid-cols-2">
 				<div class="rounded-2xl border border-green-900/40 bg-green-950/20 p-6">
-					<p class="mb-4 text-xs font-semibold uppercase tracking-widest text-green-500">✓ We say</p>
+					<p class="mb-4 text-xs font-semibold uppercase tracking-widest text-green-500">
+						✓ We say
+					</p>
 					<ul class="flex flex-col gap-2">
 						{#each voiceDos as item}
 							<li class="text-sm text-slate-300">{item}</li>
@@ -446,7 +440,9 @@
 					</ul>
 				</div>
 				<div class="rounded-2xl border border-red-900/40 bg-red-950/20 p-6">
-					<p class="mb-4 text-xs font-semibold uppercase tracking-widest text-red-400">✗ We don't say</p>
+					<p class="mb-4 text-xs font-semibold uppercase tracking-widest text-red-400">
+						✗ We don't say
+					</p>
 					<ul class="flex flex-col gap-2">
 						{#each voiceDonts as item}
 							<li class="text-sm text-slate-400">{item}</li>
@@ -461,7 +457,7 @@
 					Canonical examples
 				</p>
 
-				<div class="rounded-xl border border-white/8 bg-white/[0.03] p-5">
+				<div class="border-white/8 rounded-xl border bg-white/[0.03] p-5">
 					<p class="mb-1 text-[10px] uppercase tracking-widest text-slate-600">
 						Hero opener · direct + warm
 					</p>
@@ -471,25 +467,26 @@
 					</blockquote>
 				</div>
 
-				<div class="rounded-xl border border-white/8 bg-white/[0.03] p-5">
+				<div class="border-white/8 rounded-xl border bg-white/[0.03] p-5">
 					<p class="mb-1 text-[10px] uppercase tracking-widest text-slate-600">
 						Project tagline · understated humor
 					</p>
 					<blockquote class="text-sm italic text-slate-200">
-						"Find out exactly how many days of your life you've donated to the screen. Because someone
-						had to put a number on your TV addiction."
+						"Find out exactly how many days of your life you've donated to the screen. Because
+						someone had to put a number on your TV addiction."
 					</blockquote>
 					<p class="mt-2 text-[10px] text-slate-600">
 						TraktWastedTime — humor about the use case, not about the engineer
 					</p>
 				</div>
 
-				<div class="rounded-xl border border-white/8 bg-white/[0.03] p-5">
+				<div class="border-white/8 rounded-xl border bg-white/[0.03] p-5">
 					<p class="mb-1 text-[10px] uppercase tracking-widest text-slate-600">
 						Section subheadline · maker mindset
 					</p>
 					<blockquote class="text-sm italic text-slate-200">
-						"Building tools that solve real problems and make life easier through code and creativity."
+						"Building tools that solve real problems and make life easier through code and
+						creativity."
 					</blockquote>
 				</div>
 			</div>
@@ -503,14 +500,12 @@
 				</h2>
 			</div>
 
-			<p class="mb-8 text-sm text-slate-400">
-				Three animation primitives — click each to replay.
-			</p>
+			<p class="mb-8 text-sm text-slate-400">Three animation primitives — click each to replay.</p>
 
 			<div class="grid grid-cols-1 gap-4 sm:grid-cols-3">
 				{#each motionExamples as ex}
 					<button
-						class="group rounded-2xl border border-white/8 bg-white/[0.03] p-6 text-left transition-colors hover:border-white/20"
+						class="border-white/8 group rounded-2xl border bg-white/[0.03] p-6 text-left transition-colors hover:border-white/20"
 						onclick={() => triggerMotion(ex.id)}
 					>
 						<!-- Preview box -->
@@ -525,20 +520,20 @@
 						<p class="mb-1 font-mono text-sm font-semibold text-white">.animate-{ex.label}</p>
 						<p class="mb-3 font-mono text-[10px] text-slate-500">{ex.details}</p>
 						<p class="text-xs text-slate-400">{ex.usage}</p>
-						<p class="mt-3 text-[10px] text-slate-600 group-hover:text-slate-400 transition-colors">
+						<p class="mt-3 text-[10px] text-slate-600 transition-colors group-hover:text-slate-400">
 							Click to replay →
 						</p>
 					</button>
 				{/each}
 			</div>
 
-			<div class="mt-6 rounded-xl border border-white/8 bg-white/[0.03] p-4">
+			<div class="border-white/8 mt-6 rounded-xl border bg-white/[0.03] p-4">
 				<p class="text-xs text-slate-500">
-					<strong class="text-slate-400">Rule:</strong> One orchestrated entrance per page load creates
-					more delight than scattered micro-interactions. Use stagger delays of
-					<code class="text-[#22c55e]">{animation.staggerDelayMs}ms</code> between sequential elements.
-					All animations respect <code class="text-[#22c55e]">prefers-reduced-motion</code> via Tailwind's
-					motion-safe utilities.
+					<strong class="text-slate-400">Rule:</strong> One orchestrated entrance per page load
+					creates more delight than scattered micro-interactions. Use stagger delays of
+					<code class="text-[#22c55e]">{animation.staggerDelayMs}ms</code> between sequential
+					elements. All animations respect
+					<code class="text-[#22c55e]">prefers-reduced-motion</code> via Tailwind's motion-safe utilities.
 				</p>
 			</div>
 		</section>
@@ -546,14 +541,19 @@
 		<!-- ─── FOOTER ─── -->
 		<footer class="border-t border-white/10 pt-8 text-center">
 			<p class="font-mono text-xs text-slate-600">
-				dute.dev brand kit · <a href="/brand#colors" class="hover:text-slate-400 transition-colors">Colors</a>
-				· <a href="/brand#typography" class="hover:text-slate-400 transition-colors">Type</a>
-				· <a href="/brand#components" class="hover:text-slate-400 transition-colors">Components</a>
-				· <a href="/brand#voice" class="hover:text-slate-400 transition-colors">Voice</a>
-				· <a href="/brand#motion" class="hover:text-slate-400 transition-colors">Motion</a>
+				dute.dev brand kit · <a href="/brand#colors" class="transition-colors hover:text-slate-400"
+					>Colors</a
+				>
+				· <a href="/brand#typography" class="transition-colors hover:text-slate-400">Type</a>
+				· <a href="/brand#components" class="transition-colors hover:text-slate-400">Components</a>
+				· <a href="/brand#voice" class="transition-colors hover:text-slate-400">Voice</a>
+				· <a href="/brand#motion" class="transition-colors hover:text-slate-400">Motion</a>
 			</p>
 			<p class="mt-2 font-mono text-[10px] text-slate-700">
-				Tokens: <a href="https://github.com/JosemyDuarte/dute.dev" class="hover:text-slate-500 transition-colors">src/lib/brand.ts</a>
+				Tokens: <a
+					href="https://github.com/JosemyDuarte/dute.dev"
+					class="transition-colors hover:text-slate-500">src/lib/brand.ts</a
+				>
 				· Positioning: .agents/product-marketing-context.md
 			</p>
 		</footer>
