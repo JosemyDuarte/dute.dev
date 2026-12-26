@@ -32,6 +32,12 @@
 			<span class="font-semibold italic">reliable</span> cloud applications, ensuring service
 			stability through <span class="font-semibold italic">technical excellence</span>.
 		</p>
+		<p
+			class="mx-auto -mt-4 w-full max-w-[1000px] text-center text-base text-slate-600 sm:text-lg md:text-xl"
+		>
+			Currently working at <span class="font-semibold">Microsoft</span>, in its Game Studios advertising
+			organization.
+		</p>
 		<ContactActions />
 		<CtAs />
 
