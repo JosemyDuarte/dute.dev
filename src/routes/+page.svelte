@@ -1,6 +1,6 @@
 <script>
 	import Hero from '../components/Hero.svelte';
-	import { profilePage, toJsonLd } from '$lib/data/person';
+	import { profilePage, toJsonLd } from '#lib/data/person.ts';
 </script>
 
 <svelte:head>

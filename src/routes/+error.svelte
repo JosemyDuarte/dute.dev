@@ -1,18 +1,18 @@
 <script lang="ts">
-	import { page } from '$app/stores';
+	import { page } from '$app/state';
 </script>
 
 <svelte:head>
-	<title>Error {$page.status}</title>
+	<title>Error {page.status}</title>
 </svelte:head>
 
 <main class="flex min-h-screen flex-col items-center justify-center p-6">
 	<div class="max-w-md text-center">
 		<h1 class="mb-4 text-6xl font-bold text-gray-900">
-			{$page.status}
+			{page.status}
 		</h1>
 		<p class="mb-8 text-xl text-gray-600">
-			{$page.error?.message || 'An unexpected error occurred'}
+			{page.error?.message || 'An unexpected error occurred'}
 		</p>
 		<a
 			href="/"

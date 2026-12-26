@@ -1,10 +1,10 @@
 <script>
 	import CtAs from './CTAs.svelte';
 	import ContactActions from './ContactActions.svelte';
-	import { EXTERNAL_LINKS } from '$lib/constants';
+	import { EXTERNAL_LINKS } from '#lib/constants.ts';
 	import SectionWrapper from './SectionWrapper.svelte';
 	import ProjectCard from './ProjectCard.svelte';
-	import { projects } from '$lib/data/projects';
+	import { projects } from '#lib/data/projects.ts';
 </script>
 
 <SectionWrapper id="hero">

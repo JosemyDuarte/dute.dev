@@ -1,5 +1,5 @@
 <script>
-	import { EXTERNAL_LINKS } from '$lib/constants';
+	import { EXTERNAL_LINKS } from '#lib/constants.ts';
 </script>
 
 <div class="flex flex-wrap items-center justify-center gap-4">

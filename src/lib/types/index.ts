@@ -7,7 +7,7 @@ import type { Snippet } from 'svelte';
 /**
  * Re-export Project type for easier imports
  */
-export type { Project } from '$lib/data/projects';
+export type { Project } from '#lib/data/projects.ts';
 
 /**
  * Common component props

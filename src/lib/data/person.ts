@@ -1,4 +1,4 @@
-import { EXTERNAL_LINKS } from '$lib/constants';
+import { EXTERNAL_LINKS } from '#lib/constants.ts';
 
 const SITE_URL = 'https://dute.dev/';
 

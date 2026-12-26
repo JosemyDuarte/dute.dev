@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-This is a personal portfolio website built with SvelteKit 2 and deployed to Cloudflare Pages. The site showcases projects and provides information about Josemy Duarte.
+This is a personal portfolio website built with SvelteKit 3 and deployed to Cloudflare Pages. The site showcases projects and provides information about Josemy Duarte.
 
 ## Development Commands
 
@@ -28,7 +28,7 @@ Common commands:
 
 ### Tech Stack
 
-- **Framework**: SvelteKit 2 with Svelte 5
+- **Framework**: SvelteKit 3 with Svelte 5, configured in `vite.config.ts` (there is no `svelte.config.js`)
 - **Styling**: Tailwind CSS with Typography plugin
 - **Deployment**: Cloudflare Pages (via `@sveltejs/adapter-cloudflare`)
 - **Testing**: Vitest
@@ -49,6 +49,8 @@ Common commands:
 - `CTAs.svelte` - Call-to-action buttons
 - `SectionWrapper.svelte` - Reusable section container
 
+**Imports**: use `#lib/<path>.ts` for files in `src/lib/`, with the extension. SvelteKit 3 removed `$lib`.
+
 **State Management** (`src/store/`):
 
 - Uses Svelte's built-in stores (writable)
@@ -57,7 +59,7 @@ Common commands:
 **Styling**:
 
 - Global styles in `src/app.css`
-- Tailwind configuration in `tailwind.config.ts` and `tailwind.config.js`
+- Tailwind configuration in `tailwind.config.ts`
 - Uses Poppins font family for text elements
 
 ### Key Features
@@ -75,6 +77,8 @@ Common commands:
 - Build output directory: `.svelte-kit/cloudflare`
 - Compatibility date: 2024-12-16
 - The site uses Cloudflare Pages adapter for edge deployment
+- Keep `@sveltejs/adapter-cloudflare` on version 8: version 9 removed support for Cloudflare Pages
+- `resolutions` in `package.json` replaces a vulnerable parser that `@tailwindcss/typography` pins. Remove it once the plugin updates its own copy
 
 ### Testing
 
