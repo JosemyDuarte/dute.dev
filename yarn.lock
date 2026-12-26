@@ -90,13 +90,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@cloudflare/workers-types@npm:^5.20261217.1":
-  version: 5.20261223.1
-  resolution: "@cloudflare/workers-types@npm:5.20261223.1"
-  checksum: 10c0/60a76c8545629ee8e5b7ee01ee61497e5f2f1e52144d2428f3dc9780878113800ed51ac49db0a5583ab25e38529b859548c0fdab3981de9194d18ac6fe19f4d1
-  languageName: node
-  linkType: hard
-
 "@cloudflare/workers-utils@npm:0.67.1":
   version: 0.67.1
   resolution: "@cloudflare/workers-utils@npm:0.67.1"
@@ -1782,7 +1775,6 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "dute-dev@workspace:."
   dependencies:
-    "@cloudflare/workers-types": "npm:^5.20261217.1"
     "@eslint/compat": "npm:^1.2.3"
     "@sveltejs/adapter-cloudflare": "npm:^8.0.4"
     "@sveltejs/kit": "npm:^3.7.0"
