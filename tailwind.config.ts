@@ -17,6 +17,22 @@ export default {
 					dark: '#0d1117'
 				}
 			},
+			// Fluid sizes for the three roles above body text. Each grows with the
+			// viewport between a mobile minimum (390px) and a desktop maximum (1440px).
+			fontSize: {
+				// h1: 40px → 72px
+				display: [
+					'clamp(2.5rem, 1.5rem + 4vw, 4.5rem)',
+					{ lineHeight: '1.1', letterSpacing: '-0.02em' }
+				],
+				// h2 section titles: 30px → 48px
+				title: [
+					'clamp(1.875rem, 1.25rem + 2.5vw, 3rem)',
+					{ lineHeight: '1.15', letterSpacing: '-0.015em' }
+				],
+				// Intro paragraph under the h1: 20px → 24px
+				lead: ['clamp(1.25rem, 1.125rem + 0.5vw, 1.5rem)', { lineHeight: '1.5' }]
+			},
 			fontFamily: {
 				heading: ["'Poppins'", 'sans-serif'],
 				body: ["'Open Sans'", 'sans-serif']
