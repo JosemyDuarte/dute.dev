@@ -42,26 +42,28 @@ export const typography = {
 	fontHeading: "'Poppins', sans-serif",
 	fontBody: "'Open Sans', sans-serif",
 
-	/** Available heading weights: 400, 600, 700 */
+	/** Available heading weights: 400, 600, 700. Poppins 900 is not loaded. */
 	weightNormal: '400',
 	weightSemibold: '600',
 	weightBold: '700',
-	/** Used for display headings (e.g. "Personal Projects") */
-	weightBlack: '900',
 
 	/**
-	 * Type scale (desktop sizes — mobile uses Tailwind responsive prefixes)
-	 * Usage notes in parentheses
+	 * Fluid roles (tailwind.config.ts fontSize): mobile size → desktop size
+	 */
+	scaleDisplay: 'clamp(2.5rem, 1.5rem + 4vw, 4.5rem)', // 40–72px — h1 (text-display)
+	scaleTitle: 'clamp(1.875rem, 1.25rem + 2.5vw, 3rem)', // 30–48px — section h2 (text-title)
+	scaleLead: 'clamp(1.25rem, 1.125rem + 0.5vw, 1.5rem)', // 20–24px — hero intro (text-lead)
+
+	/**
+	 * Fixed steps (Tailwind defaults)
 	 */
 	scaleXs: '0.75rem', // 12px — category tags, captions
 	scaleSm: '0.875rem', // 14px — small labels
-	scaleBase: '1rem', // 16px — body prose
-	scaleLg: '1.125rem', // 18px — lead paragraph
-	scaleXl: '1.25rem', // 20px
-	scale2xl: '1.5rem', // 24px — card titles
-	scale3xl: '1.875rem', // 30px — featured card titles
-	scale5xl: '3rem', // 48px — hero subhead
-	scale8xl: '6rem' // 96px — display heading
+	scaleBase: '1rem', // 16px — body prose, on every viewport
+	scaleLg: '1.125rem', // 18px — secondary intro lines
+	scaleXl: '1.25rem', // 20px — card titles on mobile
+	scale2xl: '1.5rem', // 24px — card titles, group headings on mobile
+	scale3xl: '1.875rem' // 30px — project group headings (h3)
 } as const;
 
 export const spacing = {

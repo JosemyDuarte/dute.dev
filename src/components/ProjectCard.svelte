@@ -24,7 +24,7 @@
 		{/if}
 		<span class="ml-auto text-3xl" aria-hidden="true">{project.emoji}</span>
 	</div>
-	<h3 class="break-words text-xl font-bold text-white sm:text-2xl">{project.title}</h3>
+	<h4 class="break-words text-xl font-bold text-white sm:text-2xl">{project.title}</h4>
 	<p class="mt-3 leading-relaxed text-slate-300">{project.description}</p>
 
 	{#if project.workflow}

@@ -22,18 +22,16 @@
 			/>
 		</div>
 
-		<h1
-			class="mx-auto w-full max-w-[1200px] text-center text-5xl font-semibold sm:text-6xl md:text-7xl lg:text-8xl"
-		>
+		<h1 class="mx-auto w-full max-w-[1200px] text-balance text-center text-display font-semibold">
 			Hello 👋, I'm <span class="text-brand-primary">Josemy Duarte</span>
 		</h1>
-		<p class="mx-auto w-full max-w-[1000px] text-center text-xl sm:text-2xl md:text-3xl">
+		<p class="mx-auto w-full max-w-3xl text-balance text-center text-lead">
 			I assist companies in creating <span class="font-semibold italic">scalable</span> and
 			<span class="font-semibold italic">reliable</span> cloud applications, ensuring service
 			stability through <span class="font-semibold italic">technical excellence</span>.
 		</p>
 		<p
-			class="mx-auto -mt-4 w-full max-w-[1000px] text-center text-base text-slate-600 sm:text-lg md:text-xl"
+			class="mx-auto -mt-4 w-full max-w-3xl text-balance text-center text-base text-slate-600 sm:text-lg"
 		>
 			Currently working at <span class="font-semibold">Microsoft</span>, in its Game Studios
 			advertising organization.
@@ -44,7 +42,7 @@
 		<a
 			href="#projects"
 			aria-label="Scroll down to view personal projects"
-			class="mt-6 flex flex-col items-center text-gray-400 transition duration-200 hover:text-blue-400 motion-safe:animate-bounce"
+			class="mt-6 flex flex-col items-center text-slate-500 transition duration-200 hover:text-blue-400 motion-safe:animate-bounce"
 		>
 			<svg
 				xmlns="http://www.w3.org/2000/svg"
@@ -72,7 +70,7 @@
 			<!-- Section Header -->
 			<div class="mb-16 text-center">
 				<h2
-					class="bg-gradient-to-r from-white to-slate-400 bg-clip-text text-6xl font-black tracking-tight text-transparent md:text-8xl"
+					class="bg-gradient-to-r from-white to-slate-400 bg-clip-text text-title font-bold text-transparent"
 				>
 					Personal Projects
 				</h2>
@@ -81,9 +79,7 @@
 				</p>
 			</div>
 
-			<p class="mb-6 text-sm font-semibold uppercase tracking-widest text-blue-300">
-				Featured projects
-			</p>
+			<h3 class="mb-6 text-2xl font-bold text-white sm:text-3xl">Featured projects</h3>
 			<div class="grid grid-cols-1 gap-5 lg:grid-cols-3">
 				{#each projects.filter((project) => project.featured) as project (project.id)}
 					<ProjectCard {project} />
@@ -91,7 +87,7 @@
 			</div>
 
 			<div class="mb-6 mt-16">
-				<h2 class="text-3xl font-bold text-white">More projects</h2>
+				<h3 class="text-2xl font-bold text-white sm:text-3xl">More projects</h3>
 				<p class="mt-3 text-slate-400">
 					Chat analytics, e-ink plugins and an earlier automation project.
 				</p>
@@ -110,7 +106,7 @@
 		<p class="mb-4 text-sm font-semibold uppercase tracking-widest text-brand-primary">
 			Get in touch
 		</p>
-		<h2 id="contact-heading" class="text-4xl font-semibold sm:text-5xl">
+		<h2 id="contact-heading" class="text-balance text-title font-semibold">
 			Let’s talk about your next project.
 		</h2>
 		<p class="mb-8 mt-6 text-lg leading-relaxed text-slate-600">
